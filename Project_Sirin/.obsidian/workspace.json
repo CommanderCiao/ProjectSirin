@@ -1,0 +1,199 @@
+{
+  "main": {
+    "id": "e970c324c51f6789",
+    "type": "split",
+    "children": [
+      {
+        "id": "370b015663b42b25",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2dfa9d49b52ba4f4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Project_Sirin/Референсы с запчастями.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Референсы с запчастями"
+            }
+          },
+          {
+            "id": "2db998ab1777fc6b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Project_Sirin/Референсы с запчастями.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Референсы с запчастями"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "69f1502efceca6ce",
+    "type": "split",
+    "children": [
+      {
+        "id": "ea3afdb94be88fde",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c65d35619b3b6ccc",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "1418b83f5801b6ea",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "aff6ae257a23b325",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "88f07fb9a1543e05",
+    "type": "split",
+    "children": [
+      {
+        "id": "091b90b032d18d51",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "dfe9bd1fa3d45987",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Project_Sirin/Референсы с запчастями.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Референсы с запчастями"
+            }
+          },
+          {
+            "id": "5a04bb6772679607",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Project_Sirin/Референсы с запчастями.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Референсы с запчастями"
+            }
+          },
+          {
+            "id": "8a0e9b9413422310",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "8636cad232e06d11",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Project_Sirin/Референсы с запчастями.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Референсы с запчастями"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "2db998ab1777fc6b",
+  "lastOpenFiles": [
+    "Project_Sirin/Авионика.md",
+    "Project_Sirin/Анализ прототипа.md",
+    "Project_Sirin/Камера и оборудование.md",
+    "Project_Sirin/Рама.md",
+    "Project_Sirin/Референсы с запчастями.md",
+    "Project_Sirin/Силовая установка.md",
+    "Project_Sirin/Старт проекта.md",
+    "Project_Sirin/ТЗ.md",
+    "Pasted image 20250725110909.png"
+  ]
+}
